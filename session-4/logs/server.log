@@ -1,0 +1,204 @@
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:62940 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:62943)
+2026-12-11 10:07:30 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:62941)
+2026-12-11 10:07:30 [INFO] [Client-C-003] Client connected: C-003 (127.0.0.1:62942)
+2026-12-11 10:07:30 [INFO] [Client-C-001] TEXT from 127.0.0.1:62943 -> Hello from client 2
+2026-12-11 10:07:30 [INFO] [Client-C-004] Client connected: C-004 (127.0.0.1:62944)
+2026-12-11 10:07:30 [INFO] [Client-C-003] TEXT from 127.0.0.1:62942 -> Hello from client 1
+2026-12-11 10:07:30 [INFO] [Client-C-002] TEXT from 127.0.0.1:62941 -> Hello from client 0
+2026-12-11 10:07:30 [INFO] [Client-C-004] TEXT from 127.0.0.1:62944 -> Hello from client 3
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [c70d39c2] from 127.0.0.1:62943: client_2.txt (10.25 KB)
+2026-12-11 10:07:30 [INFO] [Client-C-002] Starting FILE receive [993930fd] from 127.0.0.1:62941: client_0.txt (10.25 KB)
+2026-12-11 10:07:30 [INFO] [Client-C-003] Starting FILE receive [176b110d] from 127.0.0.1:62942: client_1.txt (10.25 KB)
+2026-12-11 10:07:30 [INFO] [Client-C-004] Starting FILE receive [cb123fc6] from 127.0.0.1:62944: client_3.txt (10.25 KB)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Verified & saved FILE [c70d39c2]: client_2.txt (10.25 KB) SHA-256=b90d35f76d34083249e2eb4d24dafaba641ca9b0c8585fa9f00807b4ef7d2c7c
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:62943)
+2026-12-11 10:07:30 [INFO] [Client-C-002] Verified & saved FILE [993930fd]: client_0.txt (10.25 KB) SHA-256=60a32c567c45cf673217d9305370cf42b6d9eca823ab4229be0b690e342e6e58
+2026-12-11 10:07:30 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:62941)
+2026-12-11 10:07:30 [INFO] [Client-C-003] Verified & saved FILE [176b110d]: client_1.txt (10.25 KB) SHA-256=699aa8871fb31efcba97a26f861a76caac737f7e2dac964c34f4f01edde05ece
+2026-12-11 10:07:30 [INFO] [Client-C-004] Verified & saved FILE [cb123fc6]: client_3.txt (10.25 KB) SHA-256=ea60b47db5e63a71772a0a59985f2791aa735eb888792b31ec3280d84a580ddc
+2026-12-11 10:07:30 [INFO] [Client-C-003] Client disconnected gracefully: C-003 (127.0.0.1:62942)
+2026-12-11 10:07:30 [INFO] [Client-C-004] Client disconnected gracefully: C-004 (127.0.0.1:62944)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:62945 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:62946)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [ca998c25] from 127.0.0.1:62946: tampered.txt (15 B)
+2026-12-11 10:07:30 [ERROR] [Client-C-001] Checksum mismatch [ca998c25]: SHA-256 mismatch for tampered.txt: expected 0000000000000000000000000000000000000000000000000000000000000000, got 9aea6e95a2e226812ac4ccfcf784b3f58694331c1fca72b2a6c6060101f9cdcc
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:62946)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:62947 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:62948)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [641a9f3e] from 127.0.0.1:62948: aborted_video.bin (1.00 MB)
+2026-12-11 10:07:30 [ERROR] [Client-C-001] Incomplete file transfer [641a9f3e]: Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:07:30 [WARNING] [Client-C-001] Protocol error from C-001 (127.0.0.1:62948): Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:07:30 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:62949)
+2026-12-11 10:07:30 [INFO] [Client-C-002] Starting FILE receive [b59d29f3] from 127.0.0.1:62949: after_reconnect.txt (25 B)
+2026-12-11 10:07:30 [INFO] [Client-C-002] Verified & saved FILE [b59d29f3]: after_reconnect.txt (25 B) SHA-256=d6336b47b5328c624176f6709e923800a1485e974b0021d66ea1cdbff7d9f496
+2026-12-11 10:07:30 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:62949)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:62950 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58212)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [a791d5d2] from 127.0.0.1:58212: dataset_12mb.bin (12.00 MB)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Verified & saved FILE [a791d5d2]: dataset_12mb.bin (12.00 MB) SHA-256=b97b41208cc9715a66519ca4908ee423fd5c4456a9503b5a2411b692863457d3
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58212)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:58213 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58214)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [88fa3c69] from 127.0.0.1:58214: notes.txt (42 B)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Verified & saved FILE [88fa3c69]: notes.txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [51599e0a] from 127.0.0.1:58214: notes.txt (42 B)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Verified & saved FILE [51599e0a]: notes (1).txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58214)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:58215 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58216)
+2026-12-11 10:07:30 [INFO] [Client-C-001] TEXT from 127.0.0.1:58216 -> Hello from client laptop!
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58216)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:30 [INFO] [MainThread] Server started on 127.0.0.1:58217 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58218)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Starting FILE receive [68dcebc6] from 127.0.0.1:58218: empty.dat (0 B)
+2026-12-11 10:07:30 [INFO] [Client-C-001] Verified & saved FILE [68dcebc6]: empty.dat (0 B) SHA-256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-12-11 10:07:30 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58218)
+2026-12-11 10:07:30 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58244 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58245)
+2026-12-11 10:07:56 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:58246)
+2026-12-11 10:07:56 [INFO] [Client-C-001] TEXT from 127.0.0.1:58245 -> Hello from client 0
+2026-12-11 10:07:56 [INFO] [Client-C-003] Client connected: C-003 (127.0.0.1:58247)
+2026-12-11 10:07:56 [INFO] [Client-C-002] TEXT from 127.0.0.1:58246 -> Hello from client 1
+2026-12-11 10:07:56 [INFO] [Client-C-004] Client connected: C-004 (127.0.0.1:58248)
+2026-12-11 10:07:56 [INFO] [Client-C-003] TEXT from 127.0.0.1:58247 -> Hello from client 2
+2026-12-11 10:07:56 [INFO] [Client-C-004] TEXT from 127.0.0.1:58248 -> Hello from client 3
+2026-12-11 10:07:56 [INFO] [Client-C-003] Starting FILE receive [2d8a8f33] from 127.0.0.1:58247: client_2.txt (10.25 KB)
+2026-12-11 10:07:56 [INFO] [Client-C-004] Starting FILE receive [efa79dd2] from 127.0.0.1:58248: client_3.txt (10.25 KB)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [f4bb7855] from 127.0.0.1:58245: client_0.txt (10.25 KB)
+2026-12-11 10:07:56 [INFO] [Client-C-002] Starting FILE receive [5de5a33a] from 127.0.0.1:58246: client_1.txt (10.25 KB)
+2026-12-11 10:07:56 [INFO] [Client-C-003] Verified & saved FILE [2d8a8f33]: client_2.txt (10.25 KB) SHA-256=b90d35f76d34083249e2eb4d24dafaba641ca9b0c8585fa9f00807b4ef7d2c7c
+2026-12-11 10:07:56 [INFO] [Client-C-003] Client disconnected gracefully: C-003 (127.0.0.1:58247)
+2026-12-11 10:07:56 [INFO] [Client-C-004] Verified & saved FILE [efa79dd2]: client_3.txt (10.25 KB) SHA-256=ea60b47db5e63a71772a0a59985f2791aa735eb888792b31ec3280d84a580ddc
+2026-12-11 10:07:56 [INFO] [Client-C-004] Client disconnected gracefully: C-004 (127.0.0.1:58248)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Verified & saved FILE [f4bb7855]: client_0.txt (10.25 KB) SHA-256=60a32c567c45cf673217d9305370cf42b6d9eca823ab4229be0b690e342e6e58
+2026-12-11 10:07:56 [INFO] [Client-C-002] Verified & saved FILE [5de5a33a]: client_1.txt (10.25 KB) SHA-256=699aa8871fb31efcba97a26f861a76caac737f7e2dac964c34f4f01edde05ece
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58245)
+2026-12-11 10:07:56 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:58246)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58249 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58250)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [10553323] from 127.0.0.1:58250: tampered.txt (15 B)
+2026-12-11 10:07:56 [ERROR] [Client-C-001] Checksum mismatch [10553323]: SHA-256 mismatch for tampered.txt: expected 0000000000000000000000000000000000000000000000000000000000000000, got 9aea6e95a2e226812ac4ccfcf784b3f58694331c1fca72b2a6c6060101f9cdcc
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58250)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58251 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58252)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [d480c74b] from 127.0.0.1:58252: aborted_video.bin (1.00 MB)
+2026-12-11 10:07:56 [ERROR] [Client-C-001] Incomplete file transfer [d480c74b]: Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:07:56 [WARNING] [Client-C-001] Protocol error from C-001 (127.0.0.1:58252): Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:07:56 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:58254)
+2026-12-11 10:07:56 [INFO] [Client-C-002] Starting FILE receive [14d52a7f] from 127.0.0.1:58254: after_reconnect.txt (25 B)
+2026-12-11 10:07:56 [INFO] [Client-C-002] Verified & saved FILE [14d52a7f]: after_reconnect.txt (25 B) SHA-256=d6336b47b5328c624176f6709e923800a1485e974b0021d66ea1cdbff7d9f496
+2026-12-11 10:07:56 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:58254)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58255 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58256)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [5bfefaac] from 127.0.0.1:58256: dataset_12mb.bin (12.00 MB)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Verified & saved FILE [5bfefaac]: dataset_12mb.bin (12.00 MB) SHA-256=29e307bba31f56d5057ea17d34545c8518d07bc485738950afaf4fab31a9b8e7
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58256)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58257 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58258)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [dfd38e7e] from 127.0.0.1:58258: notes.txt (42 B)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Verified & saved FILE [dfd38e7e]: notes.txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [23288edf] from 127.0.0.1:58258: notes.txt (42 B)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Verified & saved FILE [23288edf]: notes (1).txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58258)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58259 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58260)
+2026-12-11 10:07:56 [INFO] [Client-C-001] TEXT from 127.0.0.1:58260 -> Hello from client laptop!
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58260)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:56 [INFO] [MainThread] Server started on 127.0.0.1:58261 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58262)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Starting FILE receive [737c9664] from 127.0.0.1:58262: empty.dat (0 B)
+2026-12-11 10:07:56 [INFO] [Client-C-001] Verified & saved FILE [737c9664]: empty.dat (0 B) SHA-256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-12-11 10:07:56 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58262)
+2026-12-11 10:07:56 [INFO] [MainThread] Server stopped.
+2026-12-11 10:07:57 [INFO] [MainThread] Server started on 0.0.0.0:58263 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:07:57 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:58264)
+2026-12-11 10:07:57 [INFO] [Client-C-001] TEXT from 127.0.0.1:58264 -> GUI integration test hello
+2026-12-11 10:07:57 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:58264)
+2026-12-11 10:07:57 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:09 [INFO] [MainThread] Server started on 0.0.0.0:62989 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:09 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:62990)
+2026-12-11 10:08:09 [INFO] [Client-C-001] TEXT from 127.0.0.1:62990 -> Hello Server! Sending lab_report.pdf now.
+2026-12-11 10:08:09 [INFO] [Client-C-001] Starting FILE receive [f5b9ff2c] from 127.0.0.1:62990: lab_report.pdf (222.66 KB)
+2026-12-11 10:08:09 [INFO] [Client-C-001] Verified & saved FILE [f5b9ff2c]: lab_report.pdf (222.66 KB) SHA-256=59f96e75803f354360c19369f4aa1791d274a5bccb0c97fb043d4a40ca1500fc
+2026-12-11 10:08:40 [INFO] [MainThread] Server started on 127.0.0.1:63010 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63014)
+2026-12-11 10:08:40 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:63013)
+2026-12-11 10:08:40 [INFO] [Client-C-003] Client connected: C-003 (127.0.0.1:63012)
+2026-12-11 10:08:40 [INFO] [Client-C-004] Client connected: C-004 (127.0.0.1:63011)
+2026-12-11 10:08:40 [INFO] [Client-C-002] TEXT from 127.0.0.1:63013 -> Hello from client 2
+2026-12-11 10:08:40 [INFO] [Client-C-004] TEXT from 127.0.0.1:63011 -> Hello from client 0
+2026-12-11 10:08:40 [INFO] [Client-C-001] TEXT from 127.0.0.1:63014 -> Hello from client 3
+2026-12-11 10:08:40 [INFO] [Client-C-003] TEXT from 127.0.0.1:63012 -> Hello from client 1
+2026-12-11 10:08:40 [INFO] [Client-C-003] Starting FILE receive [9ef91df2] from 127.0.0.1:63012: client_1.txt (10.25 KB)
+2026-12-11 10:08:40 [INFO] [Client-C-004] Starting FILE receive [75922012] from 127.0.0.1:63011: client_0.txt (10.25 KB)
+2026-12-11 10:08:40 [INFO] [Client-C-002] Starting FILE receive [61816c84] from 127.0.0.1:63013: client_2.txt (10.25 KB)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Starting FILE receive [195ec0ca] from 127.0.0.1:63014: client_3.txt (10.25 KB)
+2026-12-11 10:08:40 [INFO] [Client-C-003] Verified & saved FILE [9ef91df2]: client_1.txt (10.25 KB) SHA-256=699aa8871fb31efcba97a26f861a76caac737f7e2dac964c34f4f01edde05ece
+2026-12-11 10:08:40 [INFO] [Client-C-004] Verified & saved FILE [75922012]: client_0.txt (10.25 KB) SHA-256=60a32c567c45cf673217d9305370cf42b6d9eca823ab4229be0b690e342e6e58
+2026-12-11 10:08:40 [INFO] [Client-C-003] Client disconnected gracefully: C-003 (127.0.0.1:63012)
+2026-12-11 10:08:40 [INFO] [Client-C-004] Client disconnected gracefully: C-004 (127.0.0.1:63011)
+2026-12-11 10:08:40 [INFO] [Client-C-002] Verified & saved FILE [61816c84]: client_2.txt (10.25 KB) SHA-256=b90d35f76d34083249e2eb4d24dafaba641ca9b0c8585fa9f00807b4ef7d2c7c
+2026-12-11 10:08:40 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:63013)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Verified & saved FILE [195ec0ca]: client_3.txt (10.25 KB) SHA-256=ea60b47db5e63a71772a0a59985f2791aa735eb888792b31ec3280d84a580ddc
+2026-12-11 10:08:40 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63014)
+2026-12-11 10:08:40 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:40 [INFO] [MainThread] Server started on 127.0.0.1:63015 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63016)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Starting FILE receive [13c9af74] from 127.0.0.1:63016: tampered.txt (15 B)
+2026-12-11 10:08:40 [ERROR] [Client-C-001] Checksum mismatch [13c9af74]: SHA-256 mismatch for tampered.txt: expected 0000000000000000000000000000000000000000000000000000000000000000, got 9aea6e95a2e226812ac4ccfcf784b3f58694331c1fca72b2a6c6060101f9cdcc
+2026-12-11 10:08:40 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63016)
+2026-12-11 10:08:40 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:40 [INFO] [MainThread] Server started on 127.0.0.1:63017 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63018)
+2026-12-11 10:08:40 [INFO] [Client-C-001] Starting FILE receive [0a6e9dcc] from 127.0.0.1:63018: aborted_video.bin (1.00 MB)
+2026-12-11 10:08:40 [ERROR] [Client-C-001] Incomplete file transfer [0a6e9dcc]: Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:08:40 [WARNING] [Client-C-001] Protocol error from C-001 (127.0.0.1:63018): Client disconnected after 4096 of 1048576 bytes.
+2026-12-11 10:08:41 [INFO] [Client-C-002] Client connected: C-002 (127.0.0.1:63019)
+2026-12-11 10:08:41 [INFO] [Client-C-002] Starting FILE receive [cb8fb395] from 127.0.0.1:63019: after_reconnect.txt (25 B)
+2026-12-11 10:08:41 [INFO] [Client-C-002] Verified & saved FILE [cb8fb395]: after_reconnect.txt (25 B) SHA-256=d6336b47b5328c624176f6709e923800a1485e974b0021d66ea1cdbff7d9f496
+2026-12-11 10:08:41 [INFO] [Client-C-002] Client disconnected gracefully: C-002 (127.0.0.1:63019)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:41 [INFO] [MainThread] Server started on 127.0.0.1:63020 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63021)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Starting FILE receive [69515f64] from 127.0.0.1:63021: dataset_12mb.bin (12.00 MB)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Verified & saved FILE [69515f64]: dataset_12mb.bin (12.00 MB) SHA-256=bc144955709b8d93a3f0b109c0d869c85c4d95f797b96fed3c834b09d6f5dce7
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63021)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:41 [INFO] [MainThread] Server started on 127.0.0.1:63022 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63023)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Starting FILE receive [d3c10bb6] from 127.0.0.1:63023: notes.txt (42 B)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Verified & saved FILE [d3c10bb6]: notes.txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:08:41 [INFO] [Client-C-001] Starting FILE receive [11e8e622] from 127.0.0.1:63023: notes.txt (42 B)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Verified & saved FILE [11e8e622]: notes (1).txt (42 B) SHA-256=4b2767b0b2f2598adb5facbce796087305abce76329f42deb3643f648cbb8c3f
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63023)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:41 [INFO] [MainThread] Server started on 127.0.0.1:63024 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63025)
+2026-12-11 10:08:41 [INFO] [Client-C-001] TEXT from 127.0.0.1:63025 -> Hello from client laptop!
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63025)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:41 [INFO] [MainThread] Server started on 127.0.0.1:63026 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63027)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Starting FILE receive [0685e00e] from 127.0.0.1:63027: empty.dat (0 B)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Verified & saved FILE [0685e00e]: empty.dat (0 B) SHA-256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63027)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.
+2026-12-11 10:08:41 [INFO] [MainThread] Server started on 0.0.0.0:63028 (LAN IPv4: 10.11.7.128)
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client connected: C-001 (127.0.0.1:63029)
+2026-12-11 10:08:41 [INFO] [Client-C-001] TEXT from 127.0.0.1:63029 -> GUI integration test hello
+2026-12-11 10:08:41 [INFO] [Client-C-001] Client disconnected gracefully: C-001 (127.0.0.1:63029)
+2026-12-11 10:08:41 [INFO] [MainThread] Server stopped.

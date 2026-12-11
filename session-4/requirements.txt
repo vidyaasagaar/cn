@@ -1,0 +1,3 @@
+# No external third-party packages are required.
+# This application uses only the Python 3 standard library (Python 3.8+):
+# socket, threading, hashlib, json, struct, tkinter, logging, pathlib, queue, select
